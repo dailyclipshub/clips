@@ -1449,8 +1449,9 @@
   "tiktok_title": "CohhCarnage helped a stranger lift a couch in GTA 6… then woke up somewhere else 😳",
   "yt_title": "CohhCarnage helped a GTA 6 stranger… big mistake 😳 #shorts",
   "campaign": null,
-  "status": "queued",
-  "made": "2026-12-07T17:15:27+00:00"
+  "status": "skipped",
+  "made": "2026-12-07T17:15:27+00:00",
+  "skip_reason": "gambling"
  },
  {
   "file": "gta_cohhcarnage_forkliftkid_20261207.mp4",
@@ -2421,8 +2422,9 @@
   "tiktok_title": "Chat told CaseOh Red Dead 2 is better than Fallout… he took it personally 💀",
   "yt_title": "CaseOh takes Red Dead 2 vs Fallout way too seriously 💀 #shorts",
   "campaign": null,
-  "status": "queued",
-  "made": "2026-12-16T07:27:23Z"
+  "status": "skipped",
+  "made": "2026-12-16T07:27:23Z",
+  "skip_reason": "gambling"
  },
  {
   "file": "irl_kaicenat_callher_20261216.mp4",
@@ -2661,8 +2663,9 @@
   "tiktok_title": "A stranger handed Agent00 his phone… and suddenly he was LIVE 💀",
   "yt_title": "A stranger handed Agent00 his phone… big mistake 💀 #shorts",
   "campaign": null,
-  "status": "queued",
-  "made": "2026-12-17T07:24:20Z"
+  "status": "skipped",
+  "made": "2026-12-17T07:24:20Z",
+  "skip_reason": "gambling"
  },
  {
   "file": "irl_arky_truck_20261217.mp4",
@@ -3345,8 +3348,9 @@
   "tiktok_title": "xQc told an AI its Tetris is garbage… so it played faster, not better 💀",
   "yt_title": "xQc told this AI its Tetris is garbage 💀 #xQc #shorts",
   "campaign": null,
-  "status": "queued",
-  "made": "2026-12-20T06:40:47Z"
+  "status": "skipped",
+  "made": "2026-12-20T06:40:47Z",
+  "skip_reason": "gambling"
  },
  {
   "file": "irl_lacy_planejoke_20261220.mp4",
@@ -4163,5 +4167,53 @@
   "campaign": null,
   "status": "queued",
   "made": "2026-12-28T07:40:00Z"
+ },
+ {
+  "file": "irl_jinnytty_honkingdriver_20261228.mp4",
+  "url": "https://raw.githubusercontent.com/dailyclipshub/clips/media/irl_jinnytty_honkingdriver_20261228.mp4",
+  "streamer": "Jinnytty",
+  "slot": "2027-01-11T23:00",
+  "caption": "A driver honked at Jinny and she did not back down 💀 #Jinnytty #IRL #JustChatting #funny #gaming #fyp #LACY #KaiCenat",
+  "tiktok_title": "A driver honked at Jinny and she did not back down 💀",
+  "yt_title": "Driver Honked At Jinny… She Did NOT Back Down 💀 #shorts",
+  "campaign": null,
+  "status": "queued",
+  "made": "2026-12-28T17:30:00Z"
+ },
+ {
+  "file": "game_caseoh_narcolepsy_20261228.mp4",
+  "url": "https://raw.githubusercontent.com/dailyclipshub/clips/media/game_caseoh_narcolepsy_20261228.mp4",
+  "streamer": "CaseOh",
+  "slot": "2027-01-12T23:00",
+  "caption": "A cop found CaseOh lying in the snow and his excuse is insane 😭 #CaseOh #caseoh_ #gaming #funny #fyp #LACY #KaiCenat",
+  "tiktok_title": "A cop found CaseOh lying in the snow and his excuse is insane 😭",
+  "yt_title": "Cop Finds CaseOh In The Snow… His Excuse Is Insane 😭 #shorts",
+  "campaign": null,
+  "status": "queued",
+  "made": "2026-12-28T17:30:00Z"
+ },
+ {
+  "file": "darksouls_missmikkaa_secondsaway_20261228.mp4",
+  "url": "https://raw.githubusercontent.com/dailyclipshub/clips/media/darksouls_missmikkaa_secondsaway_20261228.mp4",
+  "streamer": "MissMikkaa",
+  "slot": "2027-01-13T23:00",
+  "caption": "One death means a full restart and MissMikkaa was seconds away 😱 #MissMikkaa #DarkSouls3 #DarkSouls #gaming #fyp #LACY #KaiCenat",
+  "tiktok_title": "One death means a full restart and MissMikkaa was seconds away 😱",
+  "yt_title": "One Death = Full Restart… She Was Seconds Away 😱 #DarkSouls #shorts",
+  "campaign": null,
+  "status": "queued",
+  "made": "2026-12-28T17:30:00Z"
+ },
+ {
+  "file": "game_caseoh_familyphoto_20261228.mp4",
+  "url": "https://raw.githubusercontent.com/dailyclipshub/clips/media/game_caseoh_familyphoto_20261228.mp4",
+  "streamer": "CaseOh",
+  "slot": "2027-01-14T23:00",
+  "caption": "CaseOh tried to take a Christmas family photo 💀 #CaseOh #caseoh_ #gaming #funny #fyp #LACY #KaiCenat",
+  "tiktok_title": "CaseOh tried to take a Christmas family photo 💀",
+  "yt_title": "CaseOh Tried To Take A Christmas Family Photo 💀 #shorts",
+  "campaign": null,
+  "status": "queued",
+  "made": "2026-12-28T17:30:00Z"
  }
 ]
